@@ -129,29 +129,6 @@ Technically rigorous Computer Science graduate with a strong foundation in **ITS
 
 ---
 
-## 📊 GitHub Performance Insights
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Suresh-XII&show_icons=true&theme=tokionight&count_private=true" alt="Suresh's GitHub Stats" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suresh-XII&layout=compact&theme=tokionight" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Suresh-XII&theme=tokionight" alt="GitHub Streak" />
-  <br/><br/>
-  
-  ### **📈 Weekly Contribution Metrics**
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Suresh-XII&theme=react-dark-alt" alt="Activity Graph" width="100%" />
-</div>
-
----
-
 <div align="center">
   <h3>🤝 Let's Connect!</h3>
   <p>I am looking for L1/L2 Technical Support, Service Desk, or Systems Administration roles. If you're looking for a proactive troubleshooter with strong ITSM foundations, let's chat!</p>
