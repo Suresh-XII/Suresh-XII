@@ -123,7 +123,7 @@ Technically rigorous Computer Science graduate with a strong foundation in **ITS
 
 * 🎓 **Bachelor of Computer Science and Engineering** - CGPA 7.2 | *Rajiv Gandhi College of Engineering and Technology* (2022 – 2026)
 * 🛡️ **Foundations of Cybersecurity** | *Google / Coursera* (2025)
-* 💼 **Cybersecurity Intern Certification** | *Novitech* (2022 – 2025)
+* 💼 **Cybersecurity Intern Certification** | *Novitech* (2024)
 * 💻 **Ethical Hacking and Python Security Development** | *Udemy* (2026)
 * 🧪 **Active Home Lab**: Ongoing CTF participation, Linux hardening practice, and network packet analysis using Wireshark and custom Python scripts.
 
