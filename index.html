@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO & Social Media Meta Tags -->
+  <title>Suresh S | Cybersecurity & SOC Defensive Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Suresh S - Computer Science graduate specializing in SOC Operations, Threat Detection, SIEM Log Analysis (Elastic/Wazuh), Honeypot Defense, and Python SecOps Automation.">
+  <meta name="keywords" content="Suresh S, Cybersecurity, SOC Analyst, SIEM, Wazuh, Elastic, Honeypot, Wireshark, Nmap, Threat Detection, Python Security, MITRE ATT&CK">
+  <meta name="author" content="Suresh S">
+  
+  <!-- OpenGraph / Social Cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://n0lan.netlify.app/">
+  <meta property="og:title" content="Suresh S | Cybersecurity & SOC Defensive Analyst">
+  <meta property="og:description" content="Explore live defensive security labs, honeypot telemetry, SIEM log monitoring, and an interactive ITSM incident triage simulator.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/Suresh-XII/Suresh-XII/main/banner.svg">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Suresh S | Cybersecurity & SOC Defensive Analyst">
+  <meta name="twitter:description" content="Defensive Security, SOC Operations, SIEM Ingestion, and Network Traffic Forensics.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/Suresh-XII/Suresh-XII/main/banner.svg">
+
+  <!-- Theme Styling & Favicon -->
+  <meta name="theme-color" content="#03070c">
+  <link rel="icon" type="image/svg+xml" href="./suresh-favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="site-shell">
+  
+  <!-- Navigation Header -->
+  <nav id="nav-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-title">Suresh S</span>
+        <span class="brand-subtitle">SOC Analyst // Defensive SecOps</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#simulator" class="nav-link">Triage Queue</a></li>
+        <li><a href="#projects" class="nav-link">Labs</a></li>
+        <li><a href="#education" class="nav-link">Certs</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Nav Actions & Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="./Sureshs.pdf" class="btn btn-sm btn-nav-resume" download="Sureshs.pdf" title="Download Resume">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          Resume
+        </a>
+        <div class="nav-status">
+          <span class="pulse-dot"></span>
+          <span>SOC Ready // 2026 Grad</span>
+        </div>
+        <!-- Mobile Menu Toggle Button -->
+        <button id="nav-toggle" class="nav-toggle-btn" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+      <ul class="mobile-nav-links">
+        <li><a href="#about" class="mobile-nav-link">01. About Suresh</a></li>
+        <li><a href="#skills" class="mobile-nav-link">02. Skills &amp; Telemetry</a></li>
+        <li><a href="#simulator" class="mobile-nav-link">03. Incident Triage Queue</a></li>
+        <li><a href="#projects" class="mobile-nav-link">04. Labs &amp; Projects</a></li>
+        <li><a href="#education" class="mobile-nav-link">05. Education &amp; Certifications</a></li>
+        <li><a href="#contact" class="mobile-nav-link">06. Transmission / Contact</a></li>
+        <li class="mobile-resume-item">
+          <a href="./Sureshs.pdf" class="btn btn-primary btn-block" download="Sureshs.pdf">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Download Resume (PDF)
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span>Security Operations Center // Threat Defense</span>
+        </div>
+        <h1 class="hero-title">
+          Defending Systems.<br>
+          <span>Hunting Threats.</span>
+        </h1>
+        <div class="hero-role">Cybersecurity &amp; SOC Defensive Analyst</div>
+        <p class="hero-desc">
+          Computer Science graduate specializing in <strong>threat detection, SIEM telemetry (Wazuh / Elastic), honeypot architecture, and automated log analysis</strong>. Experienced in mapping threat vectors to MITRE ATT&amp;CK and handling incident response workflows.
+        </p>
+        <div class="hero-actions">
+          <a href="./Sureshs.pdf" class="btn btn-primary" download="Sureshs.pdf">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Download Resume
+          </a>
+          <a href="https://github.com/Suresh-XII" class="btn btn-secondary" target="_blank" rel="noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            GitHub Profile
+          </a>
+          <a href="#simulator" class="btn btn-ghost">Incident Triage Sim &rarr;</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-num">5+</span>
+            <span class="metric-label">Security Labs</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">7.2</span>
+            <span class="metric-label">Degree CGPA</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">2026</span>
+            <span class="metric-label">Graduation Year</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive CLI Terminal -->
+      <div class="terminal-card">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <div class="terminal-dot dot-red"></div>
+            <div class="terminal-dot dot-yellow"></div>
+            <div class="terminal-dot dot-green"></div>
+          </div>
+          <div class="terminal-title">suresh-secops-terminal v2.4</div>
+          <div class="terminal-badge">LIVE BASH</div>
+        </div>
+        <div id="terminal-output" class="terminal-body">
+          <div class="term-input-line">
+            <span class="term-prompt">suresh@secops:~$</span>
+            <input type="text" id="term-input" class="term-input-box" placeholder="type 'help'..." autofocus autocomplete="off" spellcheck="false">
+            <span class="term-cursor"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">0x01 // IDENTITY</div>
+        <h2 class="section-title">About <span>Suresh S</span></h2>
+        <p class="section-desc">CSE Undergraduate and defensive security specialist bridging homelab engineering with real-world SOC workflows.</p>
+      </div>
+      <div class="about-grid">
+        <div class="glass-panel about-bio">
+          <p>
+            I am a Computer Science and Engineering student at Rajiv Gandhi College of Engineering and Technology (graduating in 2026). My technical focus is dedicated to <strong>Defensive Cybersecurity, Threat Detection, Security Operations (SOC), and SIEM Telemetry</strong>.
+          </p>
+          <p>
+            Inside my virtualized homelab, I architect multi-tier decoy honeypots to capture live botnet attacks, write custom Python engines to parse Linux authentication feeds (<code>auth.log</code>), dissect packet captures using Wireshark, and automate alert dispatch pipelines aligned with the <strong>MITRE ATT&amp;CK</strong> framework.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">🛡️</div>
+              <div class="highlight-text">
+                <h4>SIEM &amp; Telemetry Ingestion</h4>
+                <p>Ingesting, indexing, and correlating threat feeds via Wazuh and Elastic.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🪤</div>
+              <div class="highlight-text">
+                <h4>Decoy &amp; Honeypot Defense</h4>
+                <p>Capturing attacker brute-force credentials and mapping TTPs.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🌐</div>
+              <div class="highlight-text">
+                <h4>Network Forensics</h4>
+                <p>Dissecting PCAP network traffic and performing automated Nmap CVE audits.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">⚙️</div>
+              <div class="highlight-text">
+                <h4>SecOps Automation</h4>
+                <p>Developing Python and Bash scripts to trigger automated SMTP/JSON alerts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel details-card">
+          <h3>Security Analyst Dossier</h3>
+          <div class="detail-row">
+            <span class="detail-label">Full Name</span>
+            <span class="detail-val">Suresh S</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Primary Role</span>
+            <span class="detail-val text-accent">SOC Analyst / Defensive Security</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Email</span>
+            <span class="detail-val"><a href="mailto:Sureshshankar0016@gmail.com">Sureshshankar0016@gmail.com</a></span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Phone</span>
+            <span class="detail-val"><a href="tel:+916379920243">+91 63799 20243</a></span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">LinkedIn</span>
+            <span class="detail-val"><a href="https://linkedin.com/in/sureshsshankar" target="_blank" rel="noreferrer">in/sureshsshankar</a></span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">GitHub</span>
+            <span class="detail-val"><a href="https://github.com/Suresh-XII" target="_blank" rel="noreferrer">github.com/Suresh-XII</a></span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Location</span>
+            <span class="detail-val">Cuddalore, Tamil Nadu, India</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Availability</span>
+            <span class="detail-val text-green">Immediate (Internship / Entry-Level)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Tools Section -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">0x02 // TELEMETRY &amp; TOOLING</div>
+        <h2 class="section-title">Core Competencies &amp; <span>Arsenal</span></h2>
+        <p class="section-desc">Technical proficiencies mapped across defensive security frameworks, SIEM environments, and network auditing tools.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-container">
+          <div class="skill-card core">
+            <div class="skill-icon-wrap">🛡️</div>
+            <h3>SOC Monitoring &amp; SIEM Ingestion</h3>
+            <p>Deploying Elastic SIEM (ELK Stack) and Wazuh agents. Formulating custom alert rules, analyzing syslog streams, and prioritizing security events via severity matrices.</p>
+            <div class="skill-tags">
+              <span>Wazuh</span>
+              <span>Elasticsearch</span>
+              <span>Kibana</span>
+              <span>Syslog</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon-wrap">🪤</div>
+            <h3>Honeypot Engineering &amp; Threat Detection</h3>
+            <p>Designing interactive SSH/Telnet decoy systems to capture adversary credentials, profile malicious botnets, and log attack behavior directly into SIEM pipelines.</p>
+            <div class="skill-tags">
+              <span>Honeypots</span>
+              <span>MITRE ATT&amp;CK</span>
+              <span>Brute-Force</span>
+              <span>SQLite</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon-wrap">🌐</div>
+            <h3>Network Forensics &amp; Reconnaissance</h3>
+            <p>Conducting deep-packet inspection with Wireshark, automated subnet enumeration via Nmap, TCP/IP handshake validation, and cross-referencing services to known CVEs.</p>
+            <div class="skill-tags">
+              <span>Wireshark</span>
+              <span>Nmap</span>
+              <span>TCP/IP</span>
+              <span>CVE Mapping</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon-wrap">⚙️</div>
+            <h3>SecOps Automation &amp; Hardening</h3>
+            <p>Writing robust Python automation scripts, parsing auth telemetry, configuring SMTP alert dispatches, and administering Linux (Ubuntu/Kali) and Windows environments.</p>
+            <div class="skill-tags">
+              <span>Python 3</span>
+              <span>Bash</span>
+              <span>Linux CLI</span>
+              <span>Active Directory</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- High-DPI Radar Chart Visualizer -->
+        <div class="glass-panel radar-wrap">
+          <div class="radar-header">
+            <span>Competencies Radar</span>
+            <span class="radar-badge">Defense-Biased</span>
+          </div>
+          <div class="radar-canvas-container">
+            <canvas id="radar-chart"></canvas>
+          </div>
+          <div class="radar-legend">
+            <span>Evaluated against Entry-Level SOC Analyst benchmark</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Incident Triage Queue Simulator -->
+  <section id="simulator" class="it-simulator">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">0x03 // INCIDENT TRIAGE WORKFLOW</div>
+        <h2 class="section-title">SOC / ITSM <span>Incident Simulator</span></h2>
+        <p class="section-desc">Interactive demonstration of incident categorization, forensic triage, and SLA containment under real-world SOC/ITSM procedures.</p>
+      </div>
+      
+      <div class="sim-container">
+        <!-- Dashboard Top Header -->
+        <div class="sim-header">
+          <div class="sim-brand">
+            <span class="sim-logo">SOC-SIEM</span>
+            <span class="sim-title">Security Operations Triage Console</span>
+          </div>
+          <div class="sim-stats">
+            <div class="sim-stat-item">Active SLA Window: <span class="green-pulse">100% Compliant</span></div>
+            <div class="sim-stat-item">Resolved Tickets: <span id="closed-counter" class="green-pulse">0/4</span></div>
+            <button id="sim-reset-btn" class="btn btn-xs btn-secondary" style="display: none;">Reset Simulator</button>
+          </div>
+        </div>
+
+        <div class="sim-grid">
+          <!-- Left Ticket List Column -->
+          <div class="sim-queue">
+            <div class="queue-title-bar">Active Alert Queue (Select to Triage)</div>
+            <div id="ticket-list" class="ticket-list">
+              <!-- Dynamically populated via script.js -->
+            </div>
+          </div>
+
+          <!-- Right Triage Details Workspace -->
+          <div id="triage-workspace" class="sim-workspace">
+            <div id="ws-empty" class="workspace-empty">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
+              <p>Select an active alert ticket from the queue to initialize containment and resolution workflows.</p>
+            </div>
+            
+            <div id="ws-details" class="workspace-details" style="display: none;">
+              <div class="ws-title-row">
+                <div class="ws-id-box">
+                  <span id="ws-id">INC-1082</span>
+                  <h3 id="ws-summary">Brute-force SSH attempts on Honeypot node-01</h3>
+                </div>
+              </div>
+
+              <div class="ws-details-grid">
+                <div class="ws-item">
+                  <span class="ws-label">Category</span>
+                  <span id="ws-category" class="ws-value">Intrusion Attempt</span>
+                </div>
+                <div class="ws-item">
+                  <span class="ws-label">Affected Target / Asset</span>
+                  <span id="ws-user" class="ws-value">SSH Daemon</span>
+                </div>
+                <div class="ws-item">
+                  <span class="ws-label">Urgency</span>
+                  <span id="ws-urgency" class="ws-value">High</span>
+                </div>
+                <div class="ws-item">
+                  <span class="ws-label">Severity</span>
+                  <span id="ws-severity" class="ws-value">1 - Critical</span>
+                </div>
+              </div>
+
+              <div class="ws-item">
+                <span class="ws-label">Incident Telemetry Description</span>
+                <div class="ws-desc-box">
+                  <p id="ws-desc">Incident payload details.</p>
+                </div>
+              </div>
+
+              <div class="ws-item">
+                <span class="ws-label">Event Stream (Real-Time Raw Telemetry)</span>
+                <div class="ws-console-box">
+                  <pre id="ws-console">Awaiting containment selection...</pre>
+                </div>
+              </div>
+
+              <!-- Action selection container -->
+              <div class="ws-actions-row">
+                <span class="ws-label">Execute SLA Containment Action</span>
+                <div id="ws-action-opts" class="ws-action-options">
+                  <!-- Action options populated dynamically -->
+                </div>
+                <button id="ws-submit" class="btn btn-primary ws-submit-btn" disabled>Execute Containment</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">0x04 // LABS &amp; REPOSITORIES</div>
+        <h2 class="section-title">Featured Security <span>Labs</span></h2>
+        <p class="section-desc">Fully engineered open-source defensive utilities, honeypot sandboxes, and threat analysis pipelines.</p>
+      </div>
+
+      <!-- Project Category Filters -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Labs (5)</button>
+        <button class="filter-btn" data-filter="soc">SOC &amp; SIEM Defense</button>
+        <button class="filter-btn" data-filter="recon">Network Recon &amp; Forensics</button>
+        <button class="filter-btn" data-filter="app">Full-Stack Application</button>
+      </div>
+
+      <div class="projects-grid">
+        
+        <!-- Project 1 (Flagship: AI SOC Honeypot) -->
+        <article class="project-card featured-card" data-category="soc">
+          <div class="project-card-header">
+            <span class="project-path">~/homelab/soc-honeypot-ai</span>
+            <div class="project-flag">⭐ Flagship Lab</div>
+            <div class="project-dots">
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">SOC Honeypot using AI - Intrusion Monitoring &amp; SIEM Lab</h3>
+            <p class="project-desc">
+              Enterprise-grade SSH/Telnet honeypot monitoring and threat classification system designed for Security Operations Center workflows with live SIEM forwarding.
+            </p>
+            <ul class="project-bullets">
+              <li>Architected controlled decoy daemon capturing raw adversary handshakes, payloads, and command injections.</li>
+              <li>Integrated SQLite database logging with automated JSON schema forwarding directly into <strong>Elastic SIEM and Wazuh</strong>.</li>
+              <li>Classifies attacker tactics against <strong>MITRE ATT&amp;CK</strong> (Initial Access T1078, Credential Access T1110) with AI-assisted anomaly heuristics.</li>
+              <li>Includes comprehensive operational runbooks and multi-environment startup procedures (Linux/Docker/Windows).</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Elastic SIEM</span>
+              <span class="tech-tag">Wazuh</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">Scikit-Learn</span>
+              <span class="tech-tag">MITRE ATT&amp;CK</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/Suresh-XII/SOC_HONEYPOT" class="btn btn-secondary btn-card" target="_blank" rel="noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                View Repository
+              </a>
+              <button class="btn btn-primary btn-card btn-view-logs" data-target="log-ai-soc">Simulate Lab Event</button>
+            </div>
+
+            <!-- Log feed console area -->
+            <div id="log-ai-soc" class="project-log-drawer">
+              <div class="log-terminal">
+                <div class="log-line info">[SYS] Initialize terminal. Click Simulate Event to test AI Honeypot ingestion.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 (Security Log Monitoring & Alerting) -->
+        <article class="project-card" data-category="soc">
+          <div class="project-card-header">
+            <span class="project-path">~/homelab/log-monitoring-pipeline</span>
+            <div class="project-dots">
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Security Log Monitoring &amp; Automated Alerting Pipeline</h3>
+            <p class="project-desc">
+              Real-time Linux authentication telemetry monitor that inspects <code>auth.log</code>, computes sliding-window failure frequencies, and triggers automated SMTP escalations.
+            </p>
+            <ul class="project-bullets">
+              <li>Real-time regex log ingestion continuously tailing system authentication events.</li>
+              <li>Multi-tiered triage matrix: Low (single failure), Medium (successful auth), High (brute-force threshold or root sudo escalation).</li>
+              <li>Maintains a per-IP sliding window tracking brute-force bursts (5 failures within 60 seconds).</li>
+              <li>Serializes security incident audit records into structured JSON and dispatches instant SMTP email warnings.</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">auth.log</span>
+              <span class="tech-tag">Syslog</span>
+              <span class="tech-tag">SMTP Alerting</span>
+              <span class="tech-tag">JSON Telemetry</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/Suresh-XII/Security-Log-Monitoring-Alerting" class="btn btn-secondary btn-card" target="_blank" rel="noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                View Repository
+              </a>
+              <button class="btn btn-primary btn-card btn-view-logs" data-target="log-auth-monitor">Simulate Lab Event</button>
+            </div>
+
+            <!-- Log feed console area -->
+            <div id="log-auth-monitor" class="project-log-drawer">
+              <div class="log-terminal">
+                <div class="log-line info">[SYS] Initialize terminal. Click Simulate Event.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 (Automated Network Reconnaissance) -->
+        <article class="project-card" data-category="recon">
+          <div class="project-card-header">
+            <span class="project-path">~/homelab/recon-vulnerability-scanner</span>
+            <div class="project-dots">
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Automated Network Reconnaissance &amp; CVE Auditor</h3>
+            <p class="project-desc">
+              Python reconnaissance wrapper automating Nmap subnet discoveries, service fingerprinting, and XML parsing, mapped to an offline database of known CVE vulnerabilities.
+            </p>
+            <ul class="project-bullets">
+              <li>Automates host discovery, SYN port sweeps, and service versioning via subprocess Nmap control.</li>
+              <li>Parses raw Nmap XML structures via ElementTree, eliminating manual audit time across Class C subnets.</li>
+              <li>Cross-correlates identified service versions against an offline CVE database to produce SIEM-ready JSON and CSV reports.</li>
+              <li>Includes an offline Mock Mode allowing full demonstration without active network scanning.</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Nmap API</span>
+              <span class="tech-tag">XML Parsing</span>
+              <span class="tech-tag">CVE Correlation</span>
+              <span class="tech-tag">MITRE TA0043</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/Suresh-XII/Automated-Network-Reconnaissance" class="btn btn-secondary btn-card" target="_blank" rel="noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                View Repository
+              </a>
+              <button class="btn btn-primary btn-card btn-view-logs" data-target="log-recon">Simulate Lab Event</button>
+            </div>
+
+            <!-- Log feed console area -->
+            <div id="log-recon" class="project-log-drawer">
+              <div class="log-terminal">
+                <div class="log-line info">[SYS] Initialize terminal. Click Simulate Event.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 (Honeypot Intrusion Monitoring & PCAP Analyzer) -->
+        <article class="project-card" data-category="recon">
+          <div class="project-card-header">
+            <span class="project-path">~/homelab/honeypot-intrusion-monitor</span>
+            <div class="project-dots">
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Honeypot Intrusion Monitoring &amp; PCAP Analyzer</h3>
+            <p class="project-desc">
+              Controlled multi-threaded Python SSH decoy daemon capturing live brute-force login vectors with a companion Scapy-based PCAP packet analyzer for traffic auditing.
+            </p>
+            <ul class="project-bullets">
+              <li>Socket-based daemon emulating OpenSSH 8.9p1 on port 2222, capturing attacker client headers and credential payloads.</li>
+              <li>Offline Scapy packet analyzer dissecting raw <code>.pcap</code> captures to quantify port sweeps and connection congestion.</li>
+              <li>Structured logging with microsecond timestamps formatted for Elastic Filebeat ingestion.</li>
+              <li>Direct mapping to MITRE Credential Access (T1110) and Active Scanning (T1595).</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scapy</span>
+              <span class="tech-tag">Wireshark PCAP</span>
+              <span class="tech-tag">SSH Decoy</span>
+              <span class="tech-tag">Socket Programming</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/Suresh-XII/Honeypot-Intrusion-Monitoring" class="btn btn-secondary btn-card" target="_blank" rel="noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                View Repository
+              </a>
+              <button class="btn btn-primary btn-card btn-view-logs" data-target="log-ids">Simulate Lab Event</button>
+            </div>
+
+            <!-- Log feed console area -->
+            <div id="log-ids" class="project-log-drawer">
+              <div class="log-terminal">
+                <div class="log-line info">[SYS] Initialize terminal. Click Simulate Event.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 (Full-Stack Attendance Tracker) -->
+        <article class="project-card" data-category="app">
+          <div class="project-card-header">
+            <span class="project-path">~/production/attendance-management-portal</span>
+            <div class="project-dots">
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+              <span class="project-dot"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Full-Stack Attendance Management &amp; Analytics Portal</h3>
+            <p class="project-desc">
+              Production-ready web application built with Python Flask, SQLAlchemy, Bootstrap 5, and SQLite, featuring multi-tiered Role-Based Access Control (RBAC).
+            </p>
+            <ul class="project-bullets">
+              <li>Role-based access controllers separating Admin, Teacher, and Student permissions with secure session management.</li>
+              <li>Automated low-attendance calculation formula with batch SMTP notification triggers.</li>
+              <li>Teacher-activated 2-minute timed self-attendance window with client verification.</li>
+              <li>One-click Excel report generation and spreadsheet export via openpyxl integration.</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">SQLAlchemy</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">Bootstrap 5</span>
+              <span class="tech-tag">RBAC</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/Suresh-XII/Attendance_Tracker" class="btn btn-secondary btn-card" target="_blank" rel="noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                View Repository
+              </a>
+              <a href="https://github.com/Suresh-XII/Attendance_Tracker/blob/main/README.md" class="btn btn-primary btn-card" target="_blank" rel="noreferrer">
+                View Docs &amp; RBAC
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications Timeline -->
+  <section id="education" class="edu-certs">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">0x05 // CREDENTIALS</div>
+        <h2 class="section-title">Education &amp; <span>Certifications</span></h2>
+        <p class="section-desc">Academic foundations and verified cybersecurity certifications.</p>
+      </div>
+
+      <div class="edu-cert-grid">
+        
+        <!-- Left: Education -->
+        <div class="edu-wrap">
+          <h3 class="column-heading">Academic Degrees</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-header">
+                <span class="timeline-role">B.Tech - Computer Science &amp; Engineering</span>
+                <span class="timeline-meta">Aug 2022 - June 2026</span>
+              </div>
+              <div class="timeline-org">Rajiv Gandhi College of Engineering and Technology, Puducherry</div>
+              <div class="timeline-desc">
+                Current CGPA: <strong>7.2 / 10.0</strong>. Relevant Coursework: Network Protocols, Information Security Foundations, Operating Systems, Database Management Systems, and Object-Oriented Analysis.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Certifications -->
+        <div class="certs-wrap">
+          <h3 class="column-heading">Industry Certifications</h3>
+          <div class="certs-list">
+            
+            <div class="cert-item">
+              <div class="cert-content">
+                <span class="cert-year">2026</span>
+                <span class="cert-name">Ethical Hacking &amp; Python Security Development</span>
+                <span class="cert-issuer">Udemy Professional Certificate</span>
+              </div>
+              <a href="https://www.udemy.com/certificate/UC-d88785c8-1335-4f0e-b2ea-47ec4cde9d00/" class="cert-link" target="_blank" rel="noreferrer" title="Verify Certificate">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+
+            <div class="cert-item">
+              <div class="cert-content">
+                <span class="cert-year">2025</span>
+                <span class="cert-name">Foundations of Cybersecurity</span>
+                <span class="cert-issuer">Google // Coursera</span>
+              </div>
+              <a href="https://www.coursera.org/account/accomplishments/verify/TZUYS9C679JS" class="cert-link" target="_blank" rel="noreferrer" title="Verify Certificate">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+
+            <div class="cert-item">
+              <div class="cert-content">
+                <span class="cert-year">2024</span>
+                <span class="cert-name">Cybersecurity Intern Certification</span>
+                <span class="cert-issuer">Novitech</span>
+              </div>
+              <span class="cert-badge-tag">Verified</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">0x06 // TRANSMISSION</div>
+        <h2 class="section-title">Initiate <span>Contact</span></h2>
+        <p class="section-desc">Open to entry-level SOC Analyst positions, Defensive Security internships, and technical interviews.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="hero-desc" style="margin-bottom: 24px;">
+            I respond promptly to communications. Feel free to contact me directly for interviews, project repository walkthroughs, or cybersecurity queries.
+          </p>
+          <div class="contact-panels">
+            <div class="contact-card">
+              <div class="contact-icon">📧</div>
+              <div class="contact-meta">
+                <h4>Direct Email</h4>
+                <p><a href="mailto:Sureshshankar0016@gmail.com">Sureshshankar0016@gmail.com</a></p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">📞</div>
+              <div class="contact-meta">
+                <h4>Direct Phone</h4>
+                <p><a href="tel:+916379920243">+91 63799 20243</a></p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">💼</div>
+              <div class="contact-meta">
+                <h4>LinkedIn Network</h4>
+                <p><a href="https://linkedin.com/in/sureshsshankar" target="_blank" rel="noreferrer">linkedin.com/in/sureshsshankar</a></p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">📍</div>
+              <div class="contact-meta">
+                <h4>Base Location</h4>
+                <p>Cuddalore, Tamil Nadu, India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel contact-form-wrap" id="contact-form-container">
+          <h3>Secure Transmission</h3>
+          <p>Send a message directly to Suresh S.</p>
+          
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name / Organization</label>
+              <input type="text" id="name" class="form-input" required placeholder="e.g. Hiring Manager / Recruiter">
+            </div>
+            <div class="form-group">
+              <label for="email">Return Email Address</label>
+              <input type="email" id="email" class="form-input" required placeholder="e.g. hr@company.com">
+            </div>
+            <div class="form-group">
+              <label for="subject">Transmission Subject</label>
+              <input type="text" id="subject" class="form-input" required placeholder="e.g. SOC Analyst Role Opportunity">
+            </div>
+            <div class="form-group">
+              <label for="message">Transmission Message</label>
+              <textarea id="message" class="form-input" required placeholder="Provide role details, interview dates, or technical questions..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary contact-btn" id="contact-submit-btn">
+              <span>Send Message</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+          
+          <!-- Success Message Panel -->
+          <div id="contact-success" class="contact-success-panel" style="display: none; text-align: center; padding: 24px 0;">
+            <div class="success-icon" style="font-size: 3rem; color: hsl(var(--emerald)); margin-bottom: 16px; text-shadow: 0 0 15px hsla(var(--emerald), 0.5);">✓</div>
+            <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 12px; color: #fff;">Transmission Delivered</h3>
+            <p style="color: hsl(var(--text-muted)); line-height: 1.6; margin-bottom: 24px;">
+              Your message was received successfully.<br>
+              <strong>Suresh S will respond within 24 hours.</strong>
+            </p>
+            <button id="success-reset-btn" type="button" class="btn btn-secondary">Transmit Another Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        &copy; 2026 <span>Suresh S</span> // Cybersecurity &amp; SOC Defensive Analyst. Engineered with precision.
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Suresh-XII" target="_blank" rel="noreferrer">GitHub</a>
+        <span class="footer-sep">//</span>
+        <a href="https://linkedin.com/in/sureshsshankar" target="_blank" rel="noreferrer">LinkedIn</a>
+        <span class="footer-sep">//</span>
+        <a href="mailto:Sureshshankar0016@gmail.com">Email</a>
+      </div>
+      <div class="visitor-counter">
+        <span class="pulse-dot" style="background-color: hsl(var(--cyan)); box-shadow: 0 0 8px hsl(var(--cyan));"></span>
+        <span>Telemetry visits: <strong id="visitor-count">1,540+</strong></span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- Interactive Scripts -->
+<script src="./script.js"></script>
+</body>
+</html>
