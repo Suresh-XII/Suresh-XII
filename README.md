@@ -19,6 +19,10 @@
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Focus-Defensive%20Security%20%2F%20SOC-00D2FF?style=for-the-badge&logo=shield&logoColor=white" alt="Focus Area" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Microsoft%20Certified-SC--900-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft SC-900" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/TryHackMe-Top%209%25%20Global-red?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Top 9%" />
   
   <br/><br/>
   
@@ -140,13 +144,18 @@ Possesses hands-on experience architecting **decoy honeypots**, analyzing real-t
 
 ---
 
-## 📜 Education &amp; Certifications
+## 📜 Verified Certifications & Industry Honors
 
-* 🎓 **Bachelor of Computer Science and Engineering** | *Rajiv Gandhi College of Engineering and Technology* (2022 - 2026)
-* 🛡️ **Foundations of Cybersecurity** | *Google / Coursera*
-* 🔍 **Cybersecurity Intern Certification** | *Novitech*
-* 💻 **Ethical Hacking and Python Security Development** | *Udemy*
-* 🧪 **Active Homelab**: Ongoing defensive testing, honeypot telemetry simulation, Linux system auditing, and Wireshark traffic dissection.
+* 🛡️ **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** | *Microsoft* (August 2026)
+  * **Credential ID:** `6F597F3F9B4A192A` | **Certification No:** `C6A59F-74EA90`
+  * **Core Competencies:** Microsoft Sentinel, Defender for Endpoint (EDR), Defender for Office 365, Entra ID (IAM), Zero Trust architecture.
+* 🏆 **TryHackMe — Top 9% Globally** | Completed **SOC Level 1 Path** (SIEM analysis, alert triage, Wireshark packet inspection, incident response).
+* ⚡ **National Hackathon Finalist** | Built & deployed a live Cowrie honeypot threat-intelligence correlation system under a 24-hour sprint.
+* 🛡️ **SOC Analyst & Blue Team Trainee** | *RedTeam Hacker Academy* (Jun 2025 – Present)
+* 🎓 **Bachelor of Computer Science and Engineering** | *Rajiv Gandhi College of Engineering and Technology* (2022 – 2026) | CGPA: 7.2
+* 🔍 **Foundations of Cybersecurity** | *Google / Coursera* (Verification: `TZUYS9C679JS`)
+* 💻 **Ethical Hacking and Python Malware Analysis** | *Udemy* (Verification: `UC-d88785c8`)
+* 🔬 **Cybersecurity Intern Certification** | *Novitech R&D Labs*
 
 ---
 

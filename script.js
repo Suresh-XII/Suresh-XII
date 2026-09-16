@@ -113,6 +113,8 @@ Type 'help' to inspect available system commands.
       printToTerm("  projects  - List active defensive cybersecurity labs.", "info");
       printToTerm("  soc       - Explain SOC workflows and threat triage philosophy.", "info");
       printToTerm("  certs     - Verified industry credentials and certificates.", "info");
+      printToTerm("  sc900     - Detailed Microsoft SC-900 credential breakdown.", "info");
+      printToTerm("  tryhackme - TryHackMe global ranking and SOC Level 1 path.", "info");
       printToTerm("  triage    - Guide to the ITSM / SOC Incident Queue simulator.", "info");
       printToTerm("  contact   - Transmission pathways (email, phone, LinkedIn, GitHub).", "info");
       printToTerm("  clear     - Clear terminal buffer.", "info");
@@ -153,10 +155,29 @@ Type 'help' to inspect available system commands.
       printToTerm("  • Threat hunting mapped strictly to MITRE ATT&CK techniques.", "info");
     },
     certs: () => {
-      printToTerm("VERIFIED CERTIFICATIONS:", "term-key");
-      printToTerm("  • Ethical Hacking & Python Security Development - Udemy (2026)", "ok");
-      printToTerm("  • Foundations of Cybersecurity - Google / Coursera (2025)", "ok");
-      printToTerm("  • Cybersecurity Intern Certification - Novitech (2024)", "ok");
+      printToTerm("VERIFIED INDUSTRY CREDENTIALS:", "term-key");
+      printToTerm("  ⭐ Microsoft Certified: Security, Compliance & Identity (SC-900)", "ok");
+      printToTerm("     - Credential ID: 6F597F3F9B4A192A | Cert No: C6A59F-74EA90", "info");
+      printToTerm("     - Earned: August 22, 2026 | Signatory: Satya Nadella", "info");
+      printToTerm("  🏆 TryHackMe — Top 9% Globally (SOC Level 1 Path Completed)", "ok");
+      printToTerm("  • Google Cybersecurity Professional Certificate - Coursera (2025)", "ok");
+      printToTerm("  • Ethical Hacking & Python Malware Analysis - Udemy (2026)", "ok");
+      printToTerm("  • Cybersecurity Intern Certification - Novitech R&D (2024)", "ok");
+    },
+    sc900: () => {
+      printToTerm("MICROSOFT SC-900 OFFICIAL CREDENTIAL:", "term-key");
+      printToTerm("  Title      : Microsoft Certified: Security, Compliance, and Identity Fundamentals", "ok");
+      printToTerm("  Credential : 6F597F3F9B4A192A", "info");
+      printToTerm("  Cert Number: C6A59F-74EA90", "info");
+      printToTerm("  Issue Date : August 22, 2026", "info");
+      printToTerm("  Competencies: Microsoft Sentinel, Defender for Endpoint & Office 365, Entra ID, Zero Trust", "info");
+      printToTerm("  Status     : Online Verifiable via Microsoft Learn", "ok");
+    },
+    tryhackme: () => {
+      printToTerm("TRYHACKME GLOBAL BENCHMARK:", "term-key");
+      printToTerm("  Ranking : Top 9% Worldwide", "ok");
+      printToTerm("  Track   : SOC Level 1 Path Completed", "info");
+      printToTerm("  Skills  : SIEM analysis, alert triage, Wireshark packet inspection, incident response", "info");
     },
     triage: () => {
       printToTerm("ITSM INCIDENT SIMULATOR:", "term-key");
@@ -811,4 +832,38 @@ Type 'help' to inspect available system commands.
         visitorCountElement.textContent = "1,540+";
       });
   }
+
+  /* ==========================================================================
+     9. Microsoft SC-900 Certificate Modal Controller
+     ========================================================================== */
+  const certModal = document.getElementById("cert-modal");
+  const openModalBtn = document.getElementById("open-cert-modal");
+  const previewTrigger = document.getElementById("sc900-preview-trigger");
+  const closeModalBtn = document.getElementById("close-cert-modal");
+  const modalBackdrop = certModal ? certModal.querySelector(".cert-modal-backdrop") : null;
+
+  function openCertModal() {
+    if (!certModal) return;
+    certModal.classList.add("open");
+    certModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeCertModal() {
+    if (!certModal) return;
+    certModal.classList.remove("open");
+    certModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  if (openModalBtn) openModalBtn.addEventListener("click", openCertModal);
+  if (previewTrigger) previewTrigger.addEventListener("click", openCertModal);
+  if (closeModalBtn) closeModalBtn.addEventListener("click", closeCertModal);
+  if (modalBackdrop) modalBackdrop.addEventListener("click", closeCertModal);
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && certModal && certModal.classList.contains("open")) {
+      closeCertModal();
+    }
+  });
 });
