@@ -97,7 +97,7 @@ Possesses hands-on experience architecting **decoy honeypots**, analyzing real-t
 
 ## 🚀 Featured Cybersecurity Projects
 
-### 1. [SOC Honeypot using AI - Intrusion Monitoring & SIEM Lab](https://github.com/Suresh-XII/SOC_HONEYPOT)
+### 1. [SOC Honeypot - Intrusion Monitoring & SIEM Lab](https://github.com/Suresh-XII/SOC_HONEYPOT)
 * **Architecture:** Enterprise-grade SSH/Telnet decoy honeypot designed for SOC workflows and adversary telemetry capture.
 * **Capabilities:** Ingests connection payloads, logs threat actors into SQLite databases, and pipes structured JSON alerts into **Elastic SIEM / Wazuh**.
 * **Framework:** Correlates observed attacking behaviors against **MITRE ATT&CK** techniques (Initial Access, Credential Access).
