@@ -151,7 +151,7 @@ Possesses hands-on experience architecting **decoy honeypots**, analyzing real-t
   * **Core Competencies:** Microsoft Sentinel, Defender for Endpoint (EDR), Defender for Office 365, Entra ID (IAM), Zero Trust architecture.
 * 🏆 **TryHackMe — Top 9% Globally** | Completed **SOC Level 1 Path** (SIEM analysis, alert triage, Wireshark packet inspection, incident response).
 * ⚡ **National Hackathon Finalist** | Built & deployed a live Cowrie honeypot threat-intelligence correlation system under a 24-hour sprint.
-* 🛡️ **SOC Analyst & Blue Team Trainee** | *RedTeam Hacker Academy* (Jun 2025 – Present)
+* 🛡️ **SOC Analyst & Blue Team Trainee** | *RedTeam Hacker Academy* (Jun 2026 – Present)
 * 🎓 **Bachelor of Computer Science and Engineering** | *Rajiv Gandhi College of Engineering and Technology* (2022 – 2026) | CGPA: 7.2
 * 🔍 **Foundations of Cybersecurity** | *Google / Coursera* (Verification: `TZUYS9C679JS`)
 * 💻 **Ethical Hacking and Python Malware Analysis** | *Udemy* (Verification: `UC-d88785c8`)
