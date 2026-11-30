@@ -149,7 +149,7 @@ Possesses hands-on experience architecting **decoy honeypots**, analyzing real-t
 * 🛡️ **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** | *Microsoft* (August 2026)
   * **Credential ID:** `6F597F3F9B4A192A` | **Certification No:** `C6A59F-74EA90`
   * **Core Competencies:** Microsoft Sentinel, Defender for Endpoint (EDR), Defender for Office 365, Entra ID (IAM), Zero Trust architecture.
-* 🏆 **TryHackMe — Top 9% Globally** | Completed **SOC Level 1 Path** (SIEM analysis, alert triage, Wireshark packet inspection, incident response).
+* 🏆 **TryHackMe — Top 4% Globally** | Completed **SOC Level 1 Path** (SIEM analysis, alert triage, Wireshark packet inspection, incident response).
 * ⚡ **National Hackathon Finalist** | Built & deployed a live Cowrie honeypot threat-intelligence correlation system under a 24-hour sprint.
 * 🛡️ **SOC Analyst & Blue Team Trainee** | *RedTeam Hacker Academy* (Jun 2026 – Present)
 * 🎓 **Bachelor of Computer Science and Engineering** | *Rajiv Gandhi College of Engineering and Technology* (2022 – 2026) | CGPA: 7.2
